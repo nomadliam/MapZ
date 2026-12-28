@@ -1,0 +1,132 @@
+@import 'tailwindcss';
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background: transparent;
+  overflow: hidden;
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+  user-select: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  user-select: text;
+}
+
+.resize-corner {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  z-index: 60;
+  width: 16px;
+  height: 16px;
+  cursor: nwse-resize;
+  background: linear-gradient(135deg, transparent 50%, rgba(148, 163, 184, 0.95) 50%);
+  border-bottom-right-radius: 4px;
+}
+
+.drag {
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+
+.drag button,
+.drag input,
+.drag select,
+.drag textarea,
+.drag a,
+.drag label,
+.no-drag {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: #020617;
+  font-family: inherit;
+  outline: none;
+}
+
+.leaflet-container img,
+.leaflet-container .leaflet-marker-icon {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.mapz-pin {
+  background: none !important;
+  border: none !important;
+}
+
+.mapz-pin-glyph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 2px solid currentColor;
+  background: rgba(2, 6, 23, 0.92);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.leaflet-tooltip.mapz-tip {
+  background: rgba(2, 6, 23, 0.92);
+  color: #e2e8f0;
+  border: 1px solid rgba(51, 65, 85, 0.95);
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 11px;
+  box-shadow: none;
+}
+
+.leaflet-tooltip.mapz-tip::before {
+  border-top-color: rgba(2, 6, 23, 0.92);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0f172a;
+  color: #e2e8f0;
+  box-shadow: none;
+}
+
+.leaflet-popup-content-wrapper {
+  border: 1px solid rgba(51, 65, 85, 0.9);
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  margin: 8px 10px;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  color: #94a3b8;
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  color: #f8fafc;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.85);
+  border-radius: 999px;
+}
