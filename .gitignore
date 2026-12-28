@@ -1,0 +1,25 @@
+node_modules
+.vscode
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+.env
+.env.*
+
+# Uncompressed / unused map sources (not required to build)
+maps/Sat/
+maps/Topo/
+maps/Chenarus_hiking_v1.png
+maps/ChernarusV1.png
+maps/DayZ English.png
+
+# Local working files
+_logo_preview.png
+_logo_on_dark.png
+
+# Unpackaged binaries (the NSIS setup is published on GitHub Releases)
+*.exe
+*.blockmap
+win-unpacked/
